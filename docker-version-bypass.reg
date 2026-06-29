@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+; === Backup your registry first! ===
+; Export the whole "CurrentVersion" key before applying this.
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion]
+"EditionID"="Professional"
+"ProductName"="Windows 10 Pro"
+"CurrentBuild"="19045"
+"CurrentBuildNumber"="19045"
+"CurrentMajorVersionNumber"=dword:0000000a
+"CurrentMinorVersionNumber"=dword:00000000
+"CurrentVersion"="10.0"
